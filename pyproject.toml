@@ -1,0 +1,16 @@
+[project]
+name = "x-posts"
+version = "0.1.0"
+description = "Create and post X threads from YouTube videos"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.119.1",
+    "google-genai>=1.45.0",
+    "youtube-transcript-api>=1.2.3",
+    "yt-dlp>=2025.10.14",
+    "tweepy>=4.14.0",
+    "moviepy>=1.0.3",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
